@@ -1,0 +1,11 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+plotly
+streamlit
+nltk
+sentence-transformers
+rapidfuzz
+ollama

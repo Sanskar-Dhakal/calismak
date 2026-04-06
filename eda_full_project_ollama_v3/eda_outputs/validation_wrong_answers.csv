@@ -1,0 +1,558 @@
+source,template_type,answer_format,llm_question,correct_answer,llm_answer,fuzzy_score
+data,data_table,single_number,What is the total when you add the two numbers in the 'values 1' column?,22,[12],66.66666666666667
+data,data_table,single_number,What is the total number of students when you add together all the values from 'Number of students 1' through to 'Number of students 6'?,50,36,0.0
+data,data_table,single_number,What is the range of the values shown in 'Row 1'?,15,-1,66.66666666666667
+data,data_table,single_number,"Look at the table. In 'Row 1', what is the greatest weight shown?",18,85,66.66666666666667
+data,data_table,single_number,What is the difference between the distance recorded for 'Distance (m) 2' in 'Row 2' and the distance recorded for 'Distance (m) 2' in 'Row 1'?,18,0,0.0
+data,data_table,single_number,What is the total of all the numbers shown in 'Row 3' of the table?,57,24,0.0
+data,data_table,single_number,What is the difference between the 'Number of students 2' shown in 'Row 3' and the 'Number of students 1' shown in 'Row 1'?,17,4,0.0
+data,data_table,single_number,Look at the table. What is the number in 'Row 1' under the column 'measurements 3'?,13,4,0.0
+data,multiple_choice,text,"You are given the following list of angle measurements: 20°, 20°, 14°, 13°, 13°, 0°, 15°. What is the total sum of these angles?",95°,[109°],66.66666666666667
+data,multiple_choice,string,"In the provided data table, find the largest single score and the smallest non-zero single score. If these two scores represent the measures of Angle A and Angle B in degrees respectively, what type of angle is formed when Angle A and Angle B are added together?",Acute angle,"[180, 90]",16.666666666666664
+data,short_answer,number,The table shows four angle measurements in degrees. What is the total sum of these four angles?,53,360,66.66666666666667
+data,data_table,radio,"Using the data table above, which row has the largest total sum of angle measurements?",Row 2,[15],0.0
+data,multiple_choice,text,"Look at the angle measurements provided in Row 2 of the table: 15°, 9°, 0°, 0°, 7°, 17°. What does an angle measurement of 0° signify?",It represents a situation where there is no opening between the two arms of the angle.,It signifies a straight line or a point,52.77777777777778
+data,short_answer,number,"The table below contains various data points. If each number in the table represents an angle measurement in degrees, what is the mode of these angle measurements?",7,"[No mode value, as there is no number that appears more than once]",0.0
+data,data_table,number,"A student recorded two sets of angle measurements, 'measurements 1' and 'measurements 2', for three different shapes. The table below shows their findings in degrees.
+
+| | measurements 1 | measurements 2 |
+|---|----------------|----------------|
+| Row 1 | 13 | 17 |
+| Row 2 | 6 | 11 |
+| Row 3 | 8 | 9 |
+
+What is the sum of 'measurements 1' from Row 1 and 'measurements 2' from Row 3?",22,23,66.66666666666667
+data,patterns,mcq_single,Look carefully at all the numbers shown in the table. Which number appears in the table and is both a multiple of 4 AND a square number?,16,C,0.0
+data,patterns,mcq_multi,Look carefully at all the numbers in the table. Which of these numbers are square numbers?,"['0', '1']",A,0.0
+data,patterns,mcq_single,"Look at the numbers in 'results 1': Row 2 is 5, Row 3 is 2, and Row 4 is 3. We can see that 5 - 2 = 3. Which other 'results' column in the table has the same pattern, where the number in Row 2 minus the number in Row 3 equals the number in Row 4?",results 3,D,0.0
+data,patterns,mcq_multi,Look closely at all the numbers in the table. Which of these numbers are square numbers?,"['0', '1', '9', '16']",A,0.0
+data,patterns,mcq_multi,Look at all the numbers listed across Row 1 and Row 2. Which numbers are both even and square numbers?,"['4', '16']",C,0.0
+data,patterns,single_number,"Look at the numbers in 'Score 1' and 'Score 2' for 'Row 1' (14, 11) and 'Row 2' (11, 8). There is a consistent rule to get from 'Score 1' to 'Score 2'. If this rule was used for a new row where 'Score 1' was 7, what would 'Score 2' be?",4,5,0.0
+data,patterns,single_number,"Look at the numbers in the 'Number of students 1' column: 20, 16, 13, 9. If the pattern continues in the same way, what would be the next number in this sequence?",6,7,0.0
+data,patterns,mcq_multi,Look at all the numbers shown in the 'Temperature (°C) 1' and 'Temperature (°C) 2' columns. Select all the numbers that are prime numbers.,"['5', '7', '13', '19']",C,0.0
+data,patterns,mcq_multi,Look at the number of books borrowed by Class A and Class B for each month. In which months did Class A borrow more books than Class B? Select all the correct months.,"['September', 'November', 'June']",C,0.0
+data,patterns,true_false,"Class A recycled 49 kg of paper in Year 3. Class B recycled 48 kg of paper in Year 8. 
+
+True or False: The amount recycled by Class A in Year 3 is a square number, AND the amount recycled by Class B in Year 8 is a multiple of 6.",True,[False],40.0
+data,chart,number,"The data above shows the total number of books borrowed from the school library each month. If this data were represented in a pie chart, what would be the angle of the sector representing the number of books borrowed in February?",120,[40],66.66666666666667
+data,chart,number,"The pie chart 'Sports Day Total Points by House Team' is to be drawn based on the given data. Each house team's total points are calculated by combining scores from Class A and Class B. What is the angle, in degrees, of the sector that would represent the Red Dragons' total points?",120,[36],0.0
+data,chart,number,"Based on the chart, what was the total weight (in kg) of all materials recycled by Class A?",103,[2500],50.0
+data,angle,options,"The diagram shows an angle of 204°. Another angle, indicated by an arc, is formed around the same point. What is the size of the angle indicated by the arc?",156,C,0.0
+data,angle,numeric,A full turn is made up of two angles. One angle measures 236 degrees. The other angle measures 124 degrees. What is the difference between the larger and smaller angle?,112,60,0.0
+prompt1,datatables,single_number,"Using the data in the table, what is the mode of the measurements in Row 1?",23,4,0.0
+prompt1,datatables,mcq_multi,Identify all the mode(s) for the data in the column 'data points 8'.,"['9', '19']",C,0.0
+prompt1,datatables,single_number,"The table shows several measurements of distance in metres. Considering all the distances recorded in the table, what is the median distance?",14,16,66.66666666666667
+prompt1,datatables,single_number,"Using the data provided, calculate the median for the column labelled 'data points 5'.",19,[2.5],0.0
+prompt1,datatables,single_number,"Based on the data provided, calculate the difference between the value given for 'Time (s) 1' and the value given for 'Time (s) 2'.",17,0.5,0.0
+prompt1,datatables,text,A number is chosen at random from the values in 'Row 4'. What is the probability that the number chosen is 0? Express your answer as a fraction in its simplest form.,2/9,1/4,40.0
+prompt1,datatables,text,What is the probability of randomly selecting a number greater than 20 from the data shown in the table? Give your answer as a simplified fraction.,9/35,[3/15],66.66666666666667
+prompt1,datatables,text,"The table displays various time measurements (in seconds). If one of these time measurements is chosen completely at random from the entire table, what is the probability that the selected time is 0 seconds? Express your answer as a fraction in its simplest form.",5/63,[1/10],33.333333333333336
+prompt1,datatables,text,"If a number is selected at random from the values presented in 'Row 1', what is the probability that the selected number is less than 15? Express your answer as a simplified fraction.",1/3,[7/10],40.0
+prompt1,datatables,single_number,Calculate the median of the data presented in the 'results 4' column.,14,[2.5],0.0
+prompt1,datatables,single_number,Calculate the difference between the total sum of all values in 'Row 1' and the total sum of all values in 'Row 3'.,21,[6],0.0
+prompt1,datatables,single_number,"For the scores presented in Row 1, calculate the mean and the range. What is the sum of these two values?",32,25,66.66666666666667
+prompt1,datatables,single_number,What is the median height (in cm) recorded in the 'Height (cm) 3' column?,12,175,66.66666666666667
+prompt1,datatables,text,"The table displays the number of items sold across three categories over four different periods. If an item is selected at random from all the items sold, what is the probability that it was an item from 'Items sold 2'?",70/199,[1/12],50.0
+prompt1,datatables,single_number,What is the median of the data points provided in the table?,17.5,2,0.0
+prompt1,datatables,single_number,What is the median value for the data presented in the column labelled 'data points 1'?,10,5,0.0
+prompt1,datatables,single_number,"Using the data provided, calculate the mean time, in seconds, for the column 'Time (s) 1'.",12,15.5,66.66666666666667
+prompt1,datatables,mcq_single,"Based on the data provided, which group of students has the highest total number of students?",Number of students 5,A,0.0
+prompt1,datatables,single_number,"If one weight is chosen at random from all the weights recorded in the table, what is the probability that the weight is exactly 10 kg? Express your answer as a decimal rounded to three decimal places.",0.095,0.111,57.14285714285714
+prompt1,datatables,single_number,"Calculate the mean weight, in kg, for the data presented in the column 'Weight (kg) 1'.",21,85,0.0
+prompt1,datatables,text,A student is randomly selected from all the students represented in the table. Calculate the probability that this student belongs to the group labelled 'Number of students 4'. Give your answer as a fraction in its simplest form.,73/323,1/6,33.333333333333336
+prompt1,datatables,mcq_single,"Considering all the height measurements presented in the table, select the option that correctly states both the median height and the range of the heights.","Median: 17 cm, Range: 21 cm",C,0.0
+prompt1,datatables,text,"If a number is selected randomly from all the values listed in the table, what is the probability that the selected number is an even number? Express your answer as a simplified fraction.",5/9,[2/5],50.0
+prompt1,datatables,text,"If a number is chosen at random from all the numbers displayed in the table, what is the probability that the chosen number is even? Express your answer as a fraction in its simplest form.",15/28,[2/3],40.0
+prompt1,datatables,single_number,Calculate the median of all the distances recorded in the table. Give your answer in metres.,14,[20],0.0
+prompt1,datatables,single_number,A number is chosen at random from all the numbers presented in the table. What is the probability that the chosen number is 4?,0.1,1/10,50.0
+prompt1,datatables,text,"If one score is chosen at random from all the scores in the table, what is the probability that the chosen score is less than 10? Give your answer as a fraction in its simplest form.",7/20,3/10,57.14285714285714
+prompt1,datatables,text,A temperature reading is chosen at random from all the temperatures listed in the table. What is the probability that the chosen temperature is less than 10°C? Express your answer as a fraction in its simplest form.,16/63,[2/5],33.333333333333336
+prompt1,datatables,single_number,The table shows the heights (in cm) of six different plants. Calculate the mean height of these plants.,12.5,115,57.142857142857146
+prompt1,datatables,single_number,Calculate the mean of all the time measurements recorded in the table. Give your answer correct to two decimal places.,14.94,[2.05],28.57142857142857
+prompt1,datatables,single_number,"A scientist recorded a series of weight measurements (in kg) over several trials. If one weight is chosen at random from the entire dataset provided in the table, what is the probability that its value is less than 10 kg? Express your answer as a simplified fraction.",13/56,1/2,66.66666666666667
+prompt1,datatables,text,What is the probability that a number randomly selected from 'Row 2' is greater than 20? Express your answer as a fraction in its simplest form.,5/9,0,0.0
+prompt1,datatables,single_number,Calculate the mean of the values in the 'data points 1' column.,14,85,0.0
+prompt1,datatables,text,Calculate the range for each set of temperatures. Which set has the largest range?,Temperature (°C) 3,"Set 1: -2°C, 0°C, 5°C",40.0
+prompt1,datatables,single_number,"Consider the sequence formed by the numbers in the 'Score 4' column. If this pattern continues, what would be the next term in the sequence?",30,[25],0.0
+prompt1,datatables,single_number,"Identify the first two numerical values listed under the column 'Distance (m) 2'. If these two values were the first two terms of an arithmetic sequence, what would be the common difference of that sequence?",5,4,0.0
+prompt1,datatables,single_number,"Consider the arithmetic sequence formed by the three consecutive numbers in Row 2, starting from the 'Distance (m) 3' column. What would be the next term in this sequence?",18,5,0.0
+prompt1,datatables,single_number,"Consider an arithmetic sequence where the first term is the value found in 'Row 1', 'results 6', and the common difference is the value found in 'Row 2', 'results 2'. What is the value of the third term in this sequence?",11,17,66.66666666666667
+prompt1,datatables,single_number,"A sequence is created using specific values from the table. The first term is the value from 'data points 1' in Row 3. The second term is the value from 'data points 3' in Row 3. The third term is the value from 'data points 2' in Row 1. If this sequence is an arithmetic progression, what is the value of the fourth term?",7,4.5,0.0
+prompt1,datatables,single_number,Consider the sequence of distances shown in the table. Calculate the sum of the first 5 distances.,89,25,0.0
+prompt1,datatables,single_number,Consider the values in the fifth row of the table. The first three values form an arithmetic sequence. What is the common difference of this sequence?,9,2,0.0
+prompt1,datatables,single_number,"Consider a sequence formed by taking the values from the 'Score 1' column, starting from 'Row 1'. What is the sum of the first three terms of this sequence?",37,[10 + 12 + 15],0.0
+prompt1,datatables,single_number,Consider the sequence of heights presented in 'Row 2' of the table. What is the term number for the highest height recorded in this row?,8,5,0.0
+prompt1,datatables,single_number,"A sequence is formed where the first term is the sum of all values in the 'quantities 1' column, the second term is the sum of all values in the 'quantities 2' column, and so on. What is the fourth term of this sequence?",38,[120],0.0
+prompt1,datatables,single_number,"Consider the numbers in the third row of the table, specifically '6', '14', and '22'. These three numbers form the beginning of an arithmetic sequence. If this sequence were to continue, what would be the value of its fourth term?",30,34,66.66666666666667
+prompt1,datatables,single_number,"Consider a sequence formed by the numbers in 'Row 1', starting from 'results 1' and moving to the right. What is the difference between the 4th term and the 2nd term of this sequence?",-22,5,0.0
+prompt1,datatables,single_number,Consider the measurements in 'Row 1' of the table. The first three numbers in this row form an arithmetic sequence. What is the common difference of this sequence?,-5,2,0.0
+prompt1,datatables,single_number,"Consider an arithmetic sequence where the first term is the value in 'Row 1', 'quantities 1' and the second term is the value in 'Row 2', 'quantities 1'. What is the 6th term of this sequence?",29,[23],66.66666666666667
+prompt1,datatables,single_number,"Using the data from the table, consider the sequence formed by the first three scores in 'Row 5'. If these three scores (11, 14, 17) represent the first three terms of an arithmetic sequence, what would be the value of the 5th term in this sequence?",23,16,0.0
+prompt1,datatables,single_number,"The values in the 'Weight (kg) 2' column form a sequence. If this pattern continues, what would be the value in 'Weight (kg) 2' for Row 4?",22,4,0.0
+prompt1,datatables,single_number,"An arithmetic sequence is formed using numbers from the table. The first term of the sequence is the value found in 'Row 1', under 'results 1'. The second term of the sequence is the value found in 'Row 2', under 'results 1'. What is the 5th term of this arithmetic sequence?",-2,17,0.0
+prompt1,datatables,single_number,"Consider the numbers in the first data row under 'quantities 4', 'quantities 5', and 'quantities 6'. These three numbers form the beginning of a sequence. What is the next term in this sequence?",4,[32],0.0
+prompt1,datatables,single_number,Look at the data table. What is the difference between the time recorded at 'Time (s) 4' and the time recorded at 'Time (s) 3'?,14,0.1,66.66666666666667
+prompt1,datatables,single_number,What is the sum of the first four terms of the 'Items sold' sequence shown in the table?,77,24,0.0
+prompt1,datatables,single_number,"A sequence is formed by taking specific values from 'Row 3'. The first term is the value in the 'measurements 2' column, the second term is the value in the 'measurements 3' column, and the third term is the value in the 'measurements 5' column. What is the common difference of this arithmetic sequence?",1,0.4,0.0
+prompt1,datatables,single_number,"A new sequence is formed where each term is the sum of the corresponding numbers in the second and third rows of the table. For example, the first term of this new sequence is 23 + 3 = 26. What is the sum of the first three terms of this new sequence?",95,[26 + 5 + 7 = 38],50.0
+prompt1,datatables,single_number,"The table displays various results. Consider a sequence formed by the numbers in the first data row (the row immediately below the headers), starting from 'results 1' and continuing to 'results 9'. Calculate the sum of the first five terms of this sequence.",80,25,0.0
+prompt1,datatables,single_number,An arithmetic sequence is formed using values from the table. The first term (a) is the 'Height (cm) 1' value from 'Row 1'. The common difference (d) is found by subtracting the 'Height (cm) 1' value from 'Row 1' from the 'Height (cm) 1' value from 'Row 2'. What is the 5th term of this arithmetic sequence?,31,4.5,0.0
+prompt1,datatables,single_number,"A sequence is formed by selecting values from Row 1 of the table. The first term is the value under 'Number of students 1', the second term is the value under 'Number of students 3', the third term is the value under 'Number of students 5', and so on, following this pattern for the odd-numbered 'Number of students' columns. What is the sum of the first four terms of this sequence?",4,18,0.0
+prompt1,datatables,single_number,"Consider an arithmetic sequence where the first term is the number found in 'Row 1', 'values 1'. The common difference of this sequence is the number found in 'Row 2', 'values 1'. Calculate the 5th term of this arithmetic sequence.",92,17,0.0
+prompt1,datatables,single_number,"Consider the numbers 12, 17, and 22, which can be found within the second row of the table. If these three numbers represent the first three terms of an arithmetic sequence, what is the value of the 5th term in this sequence?",32,31,66.66666666666667
+prompt1,datatables,single_number,The table displays a sequence of daily temperatures recorded over seven consecutive days. Calculate the sum of all these temperatures.,123,19,66.66666666666667
+prompt1,datatables,single_number,"Using the values in the table, consider an arithmetic sequence where the first term is the value in 'Items sold 1' for the first row, and the common difference is 2. What term number would the value '18' (from 'Items sold 1' in the fifth row) be in this sequence?",7,5,0.0
+prompt1,datatables,single_number,"The table shows 'Score 1' and 'Score 2'. If 'Score 1' is the first term and 'Score 2' is the second term of an arithmetic sequence, what is the value of the third term in this sequence?",37,4,0.0
+prompt1,datatables,single_number,"Consider the data in 'Row 1' of the table: 12, 18, 7, 28. If the first two values (12 and 18) are the first two terms of an arithmetic sequence, what would be the value of the 5th term in this sequence?",36,35,66.66666666666667
+prompt1,datatables,single_number,Calculate the sum of all the numbers listed under 'results 1'.,96,[123],0.0
+prompt1,datatables,single_number,"Consider the nine numerical values provided in the second row of the table, representing 'Time (s)'. If these values are arranged in ascending order to form a new sequence, what is the 7th term in this ordered sequence?",26,4,0.0
+prompt1,datatables,single_number,"A pupil recorded 10 scores in five different rounds, as shown in the table. Consider the scores from the row that starts with 7, 18, 20, ... (this is the fourth row of the table). What is the sum of the first six scores in this particular row?",92,[78],0.0
+prompt1,datatables,single_number,A new sequence is created by adding the 'Height (cm) 1' value to the 'Height (cm) 2' value for each corresponding row. What is the third term of this new sequence?,26,5,0.0
+prompt1,datatables,single_number,"The numbers in 'Row 1' of the table represent the first three terms of a sequence. The pattern for generating subsequent terms is 'subtract 1, then add 2', which repeats. What is the value of the 5th term in this sequence?",24,7,0.0
+prompt1,datatables,single_number,"Consider the first three numbers in 'Row 3' of the table. If these numbers form the beginning of an arithmetic sequence, what is the 5th term of this sequence?",47,[7.5],66.66666666666667
+prompt1,datatables,single_number,"Consider the values in 'Row 1' of the table. Create a new sequence by calculating the difference between each number and the number that immediately follows it in the row (for example, the first term of the new sequence is 'measurements 2' - 'measurements 1', the second term is 'measurements 3' - 'measurements 2', and so on). What is the sum of the first three terms of this new sequence?",-5,[10 + 8 + 6],0.0
+prompt1,datatables,single_number,Calculate the total number of 'Items sold 2' across all three recorded entries in the table.,50,6,0.0
+prompt1,chart,text,"Based on the 'School Library Book Loans by Genre Last Month' chart, if a book loaned last month is chosen at random, what is the probability that it was a Mystery book? Express your answer as a fraction in its simplest form.",26/155,1/5,66.66666666666667
+prompt1,chart,mcq_single,"Based on the 'Annual Sports Day Total Points by House Team' chart, which house team achieved the highest total score when combining points from Class A and Class B?",Lions,C,0.0
+prompt1,chart,single_number,What is the range of sunflower heights (in cm) recorded for Class C over the six weeks?,75,[150-210],50.0
+prompt1,chart,text,"If a pupil is chosen at random from Class C, what is the probability that their favourite subject is either Art or English? Give your answer as a fraction in its simplest form.",142/435,1/3,66.66666666666667
+prompt1,chart,mcq_single,What percentage of the total weight of materials collected in the school recycling drive was Cardboard? Give your answer to one decimal place.,42.9%,C,0.0
+prompt1,chart,text,"Based on the average weekly attendance shown, if one student is chosen at random from all the students attending these after-school clubs, what is the probability that the student attends the Drama Club? Give your answer as a fraction in its simplest form.",5/197,1/5,50.0
+prompt1,chart,single_number,"Based on the data in the bar chart, if a single lunch item is chosen at random from all the items sold, what is the probability that it is a Jacket Potato? Give your answer rounded to 3 decimal places.",0.214,0.093,57.14285714285714
+prompt1,chart,text,"Based on the 'School Library Book Loans by Genre Last Month' chart, if a book that was loaned last month is chosen at random, what is the probability that it is a Fantasy book? Express your answer as a fraction in its simplest form.",73/314,1/5,40.0
+prompt1,chart,single_number,"Using the data presented in the bar chart, calculate the difference in total points scored between the house team with the highest total points and the house team with the lowest total points.",142,45,50.0
+prompt1,chart,single_number,The pie chart displays the recorded height of a classroom sunflower for each of the six weeks. What is the total combined height of the sunflower recorded over all six weeks?,344,[120],0.0
+prompt1,chart,single_number,"According to the line chart, what is the total number of pupils from all classes who chose 'Maths' as their favourite school subject?",213,25,66.66666666666667
+prompt1,chart,text,For which recycled material was the difference in weight collected between Class A and Class B the greatest?,Aluminium Cans,Glass,50.0
+prompt1,chart,single_number,Calculate the mean average weekly attendance for Class B across all after-school clubs shown in the chart.,66,85,0.0
+prompt1,chart,text,"Based on the data shown in the pie chart, if a student from Class A who bought one of these lunch items is chosen at random, what is the probability that they bought a 'Pizza Slice'? Give your answer as a fraction in its simplest form.",67/152,1/4,33.333333333333336
+prompt1,chart,mcq_single,"Based on the chart, which class loaned the greatest total number of books last month?",Class C,B,0.0
+prompt1,chart,text,What is the probability that a randomly selected point from the Annual Sports Day was scored by the Lions house team? Give your answer as a fraction in its simplest form.,28/73,1/3,66.66666666666667
+prompt1,chart,single_number,"The plant height of a classroom sunflower (Class A) was recorded over six weeks as follows: Week 1 (21 cm), Week 2 (72 cm), Week 3 (27 cm), Week 4 (45 cm), Week 5 (45 cm), Week 6 (81 cm). If these weekly height measurements were represented as sectors in a pie chart, what percentage of the total cumulative height over the six weeks is accounted for by Week 6? Give your answer correct to one decimal place.",27.8,6.0,0.0
+prompt1,chart,text,A pupil is chosen at random from Class B. What is the probability that their favourite school subject is History? Express your answer as a fraction in its simplest form.,29/188,1/3,33.333333333333336
+prompt1,chart,text,"If a pupil is chosen at random from all those who attend an after-school club, what is the probability that they attend the Chess Club? Express your answer as a simplified fraction.",29/92,1/3,33.333333333333336
+prompt1,chart,single_number,Calculate the difference between the total number of Salad Boxes sold and the total number of Fruit Pots sold across both Class A and Class B combined.,4,-120,0.0
+prompt1,chart,text,"If a book loaned by Class B last month was chosen at random, what is the probability that it was a Non-Fiction book? Give your answer as a fraction in its simplest form.",21/110,1/2,66.66666666666667
+prompt1,chart,single_number,"Based on the Annual Sports Day Total Points by House Team, calculate the percentage of total points scored by the Eagles. Round your answer to one decimal place.",46.2,85.7,33.333333333333336
+prompt1,chart,text,"Based on the survey results, which school subject was chosen by the fewest pupils in total across all three classes (Class A, Class B, and Class C combined)?",Science,[Geography],22.22222222222222
+prompt1,chart,single_number,"According to the pie chart data, what percentage of the total weight collected in the school recycling drive was Aluminium Cans? Give your answer to one decimal place.",23.1,45.1,66.66666666666667
+prompt1,chart,text,"Based on the chart, which after-school club had the highest total average weekly attendance when considering all classes?",Chess Club,[No data provided],16.666666666666664
+prompt1,chart,single_number,Calculate the difference between the total number of books loaned by Class A and the total number of books loaned by Class B.,24,45,66.66666666666667
+prompt1,chart,single_number,Calculate the total number of points scored by the 'Tigers' house team across all classes.,213,[45],0.0
+prompt1,chart,single_number,"Calculate the mean height, in cm, of the sunflower grown by Class A over the six weeks.",61.5,[215],66.66666666666667
+prompt1,chart,single_number,What percentage of pupils from Class A chose English as their favourite school subject? Give your answer to one decimal place.,23.5,45.8,40.0
+prompt1,chart,single_number,"Based on the line chart, what is the total weight of all recycled materials collected by Class A?",81,1200,66.66666666666667
+prompt1,chart,text,"Using the line chart, calculate the total average weekly attendance for each after-school club by summing the attendance from Class A, Class B, Class C, and Class D. Which after-school club had the highest total average weekly attendance?",Chess Club,"[Class A: 85, Class B: 92, Class C: 88, Class",50.0
+prompt1,chart,text,"Based on the data presented in the bar chart, which single food item was the most popular overall across all four classes (Class A, Class B, Class C, and Class D) combined?",Salad Box,Pizza,28.57142857142857
+prompt1,chart,single_number,"Based on the chart, calculate the total number of books loaned by the class that had the highest overall number of book loans.",386,240,0.0
+prompt1,chart,single_number,"Based on the 'Annual Sports Day Total Points by House Team' chart, what is the difference between the total points scored by the highest-scoring house team and the lowest-scoring house team?",42,85,0.0
+prompt1,chart,single_number,"A pie chart represents the 'Growth of Classroom Sunflower Over Six Weeks', where each sector shows an individual week's plant height as a proportion of the total sum of all recorded weekly heights. Using the provided data, calculate the percentage of the total sum of recorded heights that Week 2 represents. Round your answer to one decimal place.",26.4,34.6,40.0
+prompt1,chart,single_number,"What is the difference between the total number of pupils who chose English as their favourite subject and the total number of pupils who chose History as their favourite subject, considering all classes?",21,0,0.0
+prompt1,chart,single_number,"Using the bar chart, calculate the total weight, in kilograms (kg), of all recycled materials collected by both Class A and Class B combined.",331,24,0.0
+prompt1,chart,text,"Based on the chart, which class showed the greatest range in average weekly attendance across all the after-school clubs?",Class C,[No data provided],28.57142857142857
+prompt1,chart,text,"Based on the bar chart, what is the probability that a randomly selected lunch item sold by Class B was a Yoghurt? Give your answer as a fraction in its simplest form.",85/228,1/4,33.333333333333336
+prompt1,chart,text,What is the probability that a book chosen at random from all books loaned by Class C last month was a Biography book? Give your answer as a fraction in its simplest form.,81/442,1/5,66.66666666666667
+prompt1,chart,single_number,Calculate the mean height of the sunflower grown by Class B over the six weeks. Give your answer to one decimal place.,41.3,[22.1],40.0
+prompt1,chart,text,A pupil is selected at random from Class B. What is the probability that their favourite subject is Science? Express your answer as a fraction in its simplest form.,39/245,1/2,66.66666666666667
+prompt1,chart,mcq_single,"Based on the chart, which recycled material had the greatest total weight collected across all three classes (Class A, Class B, and Class C)?",Aluminium Cans,D,0.0
+prompt1,chart,text,"If a lunch item is randomly selected from all the items sold to Class B, what is the probability that it is a Yoghurt? Express your answer as a fraction in its simplest form.",7/227,1/4,40.0
+prompt1,chart,single_number,"According to the 'School Library Book Loans by Genre Last Month' chart, what was the total number of books loaned across all genres last month?",207,"[2,500]",66.66666666666667
+prompt1,chart,single_number,"For each lunch option, calculate the difference between the number of pupils in Class B and Class A (Number of pupils in Class B - Number of pupils in Class A). Considering these differences as a sequence in the order they appear on the chart's x-axis (Pasta, Pizza, Sandwich, Salad Bar, Hot Meal), what is the sum of the first four terms of this sequence?",127,-3,0.0
+prompt1,chart,single_number,"The points scored by the four house teams are Lions: 88, Tigers: 26, Eagles: 69, and Sharks: 49. If these scores are arranged in ascending order to form a sequence, what is the sum of the second term and the fourth term of this sequence?",137,85,0.0
+prompt1,chart,single_number,"The number of votes for each subject, in the order they appear on the x-axis (Maths, English, Science, History, Art, PE, Music), can be considered as a sequence. A new sequence is formed by calculating the difference between the number of votes for each consecutive subject. For example, the first term of this new sequence is 'Votes for English' minus 'Votes for Maths', and the second term is 'Votes for Science' minus 'Votes for English'. What is the third term of this new sequence?",-6,4,0.0
+prompt1,chart,single_number,"The chart displays the number of students in Class A and Class B who use different modes of transport. Consider the number of students for Class A for each mode of transport (Walk, Bike, Car, Bus, Train) as a sequence. Do the same for Class B. A new sequence is formed by calculating the difference (Number of students in Class B - Number of students in Class A) for each corresponding mode of transport. What is the sum of all the terms in this new sequence?",57,0,0.0
+prompt1,chart,single_number,"Consider the participation numbers for Class A, in the order of the clubs listed on the chart. If the number of participants for the Chess Club and Drama Club were the first two terms of an arithmetic sequence, what would be the value of the third term in this sequence?",62,17,0.0
+prompt1,chart,text,"The amounts raised by Class A each week form a sequence. Calculate the sequence of differences between consecutive weeks for Class A. Start by finding the difference between Week 2 and Week 1, then Week 3 and Week 2, and so on. List the terms of this difference sequence in order.","92, 0, -9, -43, -34","[0, 2, 4, 6, 8, 10, 12",47.61904761904761
+prompt1,chart,single_number,"Consider the number of pupils who chose each lunch option, ordered from the least popular to the most popular. If these numbers form the first five terms of a sequence, what is the sum of the first three terms of this sequence?",110,4,0.0
+prompt1,chart,single_number,Consider the points scored by Class B for each house team as a sequence. What is the total sum of points accumulated by Class B across all four houses?,263,0,0.0
+prompt1,chart,single_number,The chart displays the number of votes for various school subjects. Create a sequence by arranging the number of votes for each subject in ascending order. What is the sum of the first three terms of this sequence?,25,18,0.0
+prompt1,chart,single_number,"A researcher is studying patterns in student travel. They decide to form an arithmetic sequence using data from the pie chart. If the number of students who travel by 'Bike' is taken as the first term of the sequence, and the number of students who travel by 'Car' is taken as the second term, what would be the fifth term of this arithmetic sequence?",33,25,0.0
+prompt1,chart,single_number,The number of participants for each after-school club can be arranged in descending order to form a sequence. What is the sum of the first three terms in this sequence?,240,75,0.0
+prompt1,chart,text,"Based on the 'Class 4's Monthly Reading Challenge Progress' chart, identify the period of two consecutive months during which Class A's total number of books read decreased by the greatest amount.",October and November,[No data provided],44.44444444444444
+prompt1,chart,single_number,"Consider the number of pupils who chose 'Pasta' as the first term of an arithmetic sequence. If the number of pupils who chose 'Sandwich' is the third term of this same arithmetic sequence, what would be the fifth term of the sequence?",79,8,0.0
+prompt1,chart,single_number,"The pie chart shows the number of votes for favourite school subjects in Year 7. If these vote counts are arranged in a sequence from the highest number of votes to the lowest number of votes, what is the sum of the votes for the top three subjects in this sequence?",265,24,66.66666666666667
+prompt1,chart,single_number,"Consider the number of students who travel to school by Bike and the number of students who travel by Bus. If these two numbers represent the first two terms of an arithmetic sequence, what would be the value of the 5th term in this sequence?",66,25,0.0
+prompt1,chart,single_number,The number of participants for Class A in the 'Chess Club' and 'Drama Club' are the first two terms of an arithmetic sequence. What is the 5th term of this sequence?,-14,17,50.0
+prompt1,chart,single_number,Consider the sequence of amounts raised by Class A over the six weeks. What is the positive difference between the highest amount and the lowest amount raised by Class A during this period?,88,24,0.0
+prompt1,chart,single_number,"The chart 'Class 4's Monthly Reading Challenge Progress' shows the total number of books read by Class A for different months. Consider the sequence of total books read for each month as presented in the chart (51, 27, 27, 53, 74, 15, 51, 22). Form a new sequence by calculating the month-to-month change in the number of books read. For example, the first change is from September to October, calculated as (Books Read in October - Books Read in September). What is the sum of all the terms in this new sequence of month-to-month changes?",-29,-38,50.0
+prompt1,chart,single_number,"Consider a sequence formed by the number of pupils choosing 'Sandwich' from Class A, then Class B. If this sequence were to continue as an arithmetic progression, what would be its common difference?",16,2,0.0
+prompt1,chart,single_number,"The pie chart titled 'Sports Day Overall Points by House' shows the total points scored by the four house teams. If these points are arranged in ascending order to form a numerical sequence, what is the difference between the third term and the second term of this sequence?",6,7,0.0
+prompt1,chart,single_number,"Based on the chart 'How Students in Year 6 Travel to School':
+Let the number of students who travel by 'Car' represent the first term (u₁) of an arithmetic sequence.
+Let the number of students who travel by 'Bus' represent the third term (u₃) of the same arithmetic sequence.
+What is the value of the second term (u₂) in this sequence?",42,4.5,66.66666666666667
+prompt1,chart,single_number,"The pie chart titled 'Student Participation in After-School Clubs' displays the number of participants for each club. If these participant numbers are arranged in ascending order to form a sequence, what is the sum of the first three terms of this sequence?",44,24,66.66666666666667
+prompt1,chart,single_number,Calculate the increase in Class A's fundraising total from Week 2 to Week 3.,29,[150],0.0
+prompt1,chart,single_number,"Based on the chart, what was the greatest decrease in the total number of books read by Class B from one month to the next?",38,6,0.0
+prompt1,chart,single_number,"Consider the number of pupils in Class A who chose each lunch option, listed in the order they appear on the chart's x-axis. What is the sum of the first three terms of the sequence formed by these numbers?",115,12,66.66666666666667
+prompt1,chart,single_number,"The points scored by the house teams are listed in the order: Lions, Tigers, Eagles, Sharks. These points form a sequence. Create a new sequence where each term is the difference between consecutive scores from the first sequence (e.g., 'Tigers' points minus 'Lions' points', 'Eagles' points minus 'Tigers' points', and so on). What is the sum of the terms in this new sequence?",2,-3,0.0
+prompt1,chart,single_number,The numbers of votes for each subject are used to form a sequence by arranging them in ascending order. Calculate the sum of the first three terms of this sequence.,53,18,0.0
+prompt1,chart,single_number,"The number of students who travel by 'Walk' for each class (Class A, Class B, Class C, and Class D), when listed in order, forms a sequence. What is the sum of the first three terms of this sequence?",173,4,0.0
+prompt1,chart,single_number,Calculate the total amount of money Class A raised over the six weeks shown in the chart.,361,"[2,500,000]",0.0
+prompt1,chart,single_number,"If the number of pupils choosing each lunch option is treated as a sequence, ordered from left to right as displayed on the chart's x-axis (Pasta, Pizza, Sandwich, Salad Bar, Hot Meal), what is the sum of the first three terms of this sequence?",222,21,66.66666666666667
+prompt1,chart,single_number,"For Sports Day, calculate the total points scored by the 'Lions' house and the 'Tigers' house. If these two total scores were the first two terms of an arithmetic sequence, what would be the sum of the first 4 terms of this hypothetical sequence?",500,[38],0.0
+prompt1,chart,single_number,"For Class C, calculate the total number of votes given for the subjects Science, History, and Art.",131,[Total votes: 300],33.333333333333336
+prompt1,chart,single_number,"Consider the number of students using each mode of transport, in the order they are listed on the x-axis (Walk, Bike, Car, Bus, Train), as the terms of a sequence. What is the sum of the first three terms of this sequence?",90,3,0.0
+prompt1,chart,mcq_single,During which week did Class 5's fundraising amount show the largest increase compared to the previous week?,Week 4,B,0.0
+prompt1,chart,single_number,"The total points scored by each house (Lions, Tigers, Eagles, and Sharks) are arranged in ascending order to form a sequence. What is the difference between the third term and the second term of this sequence?",60,4,0.0
+prompt1,chart,single_number,The number of votes for each subject can be arranged to form a sequence in ascending order. What is the sum of the first four terms of this sequence?,70,12,0.0
+prompt1,chart,single_number,"The chart titled 'How Students in Year 6 Travel to School' shows the number of students using five different modes of transport. If the numbers of students for each mode of transport are arranged in ascending order to form a numerical sequence, what is the value of the third term in this new sequence?",60,4,0.0
+prompt1,chart,single_number,"The chart 'Student Participation in After-School Clubs' shows the number of participants for each club. If the number of participants for each club, in the order they appear on the x-axis, forms a sequence `P_1, P_2, P_3, ...`, calculate the value of `P_5 - P_2`.",22,17,0.0
+prompt1,chart,single_number,"The chart title describes Class 4's monthly reading progress. Considering the number of books read each month as a sequence based on the recorded data, what is the largest increase in the number of books read between any two consecutive months shown?",71,13,66.66666666666667
+prompt1,chart,single_number,"If a pie chart were to be drawn to represent the total books read per class, calculate the angle of the sector that would represent the books read by Year 4. Give your answer to one decimal place.",99.5,25.7,40.0
+prompt1,chart,single_number,"Based on the line chart, what is the difference in the number of pupils between the most popular and the least popular school lunch option this week?",21,45,0.0
+prompt1,chart,single_number,"Using the 'Sports Day Points Scored by Each House Team' chart, calculate the total number of points scored by all house teams across both Class A and Class B.",375,420,0.0
+prompt1,chart,single_number,What was the difference between the highest and lowest average attendance recorded for Class B over the seven months?,24,12.1,50.0
+prompt1,chart,single_number,What is the difference between the total number of pupils who chose PE and the total number of pupils who chose Art across all classes?,82,6,0.0
+prompt1,chart,text,"Calculate the total weight of recycled materials collected by all classes on each day of the week. Based on your calculations, on which day was the greatest total weight collected, and what was this maximum total weight in kg?","Friday, 233 kg",[Total weight collected on each day,46.15384615384615
+prompt1,chart,single_number,"Based on the chart, what is the difference between the highest and lowest number of books read by Class A across all the year groups?",24,12,66.66666666666667
+prompt1,chart,single_number,"Based on the data presented in the chart, what is the difference between the total number of pupils who chose the most popular lunch option and the total number of pupils who chose the least popular lunch option across all classes?",96,[15],0.0
+prompt1,chart,single_number,Calculate the total difference in points scored between Class A and Class B across all house teams.,43,[15],0.0
+prompt1,chart,single_number,"Calculate the total average attendance for all four classes (Class A, Class B, Class C, and Class D) in December.",180,85,50.0
+prompt1,chart,single_number,"In the pie chart 'Pupils' Favourite School Subjects', calculate the angle of the sector that represents pupils who chose 'Maths'. Give your answer to one decimal place.",99.7,27.8,40.0
+prompt1,chart,single_number,The chart shows the weight of recycled materials collected by Class A each day. What is the total weight of recycled materials collected from Monday to Friday?,285,[45],66.66666666666667
+prompt1,chart,single_number,"Based on the chart 'Total Books Read Per Class in the Monthly Reading Challenge', calculate the total number of books read by Class A across all the year groups shown.",358,[120],0.0
+prompt1,chart,single_number,What is the difference between the total number of pupils who chose 'Roast Dinner' and the total number of pupils who chose 'Vegetarian Pasta' across both Class A and Class B?,27,[10],0.0
+prompt1,chart,single_number,"Based on the line chart 'Sports Day Points Scored by Each House Team', what is the difference in total points scored between the house with the highest score and the house with the lowest score?",27,85,0.0
+prompt1,chart,single_number,"Using the bar chart, calculate the mean average attendance for Class B across all seven months, giving your answer to one decimal place.",60.3,24.1,33.333333333333336
+prompt1,chart,single_number,"Calculate the angle of the sector representing 'Science' in the pie chart, rounded to one decimal place.",75.8,25.7,57.14285714285714
+prompt1,chart,single_number,"Calculate the total weight of recycled materials, in kg, collected by all classes combined on Thursday and Friday.",268,0,0.0
+prompt1,chart,single_number,"Using the information presented in the pie chart, determine the percentage of the total books read that were contributed by Year 5. Give your answer to one decimal place.",31.5,32.6,57.14285714285714
+prompt1,chart,single_number,"Based on the pie chart 'Pupils' Favourite School Lunch Options This Week', calculate the angle of the sector that represents pupils who chose 'Roast Dinner'. Give your answer to one decimal place.",201.7,27.4,50.0
+prompt1,chart,single_number,Calculate the angle of the sector representing Shark House's points in the pie chart. Round your answer to one decimal place.,136.6,25.7,33.333333333333336
+prompt1,chart,single_number,"According to the data provided for the Average Attendance for After-School Art Club, what percentage of the total average attendance over the seven months occurred in February? Round your answer to one decimal place.",18.1,25.7,33.333333333333336
+prompt1,chart,single_number,"What is the angle of the sector representing 'Science' in the pie chart, rounded to one decimal place?",124.6,25.7,50.0
+prompt1,chart,single_number,Calculate the difference between the total weight of recycled materials collected by Class A and the total weight collected by Class B over the entire week.,99,[15],0.0
+prompt1,chart,single_number,"In a pie chart representing the pupils' favourite school lunch options, calculate the angle of the sector for 'Roast Dinner', rounded to one decimal place.",105.2,25.7,57.14285714285714
+prompt1,chart,single_number,"Based on the 'Sports Day Points Scored by Each House Team' chart, what is the difference in points between the house that scored the most and the house that scored the least?",17,85,0.0
+prompt1,chart,single_number,What was the difference between the highest average attendance recorded by Class A and the lowest average attendance recorded by Class B across the seven months?,73,12.8,0.0
+prompt1,chart,single_number,What percentage of pupils in Class A chose Science as their favourite subject? Round your answer to one decimal place.,13.6,75.1,40.0
+prompt1,chart,single_number,"Based on the chart, what is the total weight, in kilograms (kg), of recycled materials collected from Monday to Friday?",186,250,0.0
+prompt1,chart,text,"Based on the provided chart, identify the class that read the greatest total number of books across all the year groups presented.",Class C,Year 7,36.36363636363637
+prompt1,chart,single_number,Calculate the difference between the total number of pupils who chose 'Fish & Chips' and the total number of pupils who chose 'Salad Bar' across all classes shown in the chart.,35,[10],0.0
+prompt1,chart,single_number,Calculate the total number of points scored by Class A across all house teams.,251,[Total points scored],0.0
+prompt1,chart,single_number,Calculate the sum of the average attendances for Class A over the seven months shown in the chart.,400,35,0.0
+prompt1,chart,single_number,"The pie chart titled 'Pupils' Favourite School Subjects' shows the preferences of pupils in Class A. Calculate the angle of the sector representing 'Maths' as a favourite subject, to one decimal place.",10.1,32.4,33.333333333333336
+prompt1,chart,single_number,"What was the total weight, in kilograms, of recycled materials collected by Class A throughout the week?",162,0,0.0
+prompt1,chart,single_number,"Based on the chart, calculate the total number of books read by Class A across all the year groups presented.",190,240,50.0
+prompt1,chart,single_number,"Based on the chart, what percentage of pupils chose 'Chicken Burger' as their favourite school lunch option this week? Give your answer to one decimal place.",24.6,25.1,57.14285714285714
+prompt1,chart,single_number,What is the difference between the highest and the lowest average monthly attendance recorded by Class C over the seven months shown in the chart?,26,12,66.66666666666667
+prompt1,chart,single_number,"Calculate the total number of pupils across all four classes (Class A, Class B, Class C, and Class D) who chose Science as their favourite school subject.",182,24,66.66666666666667
+prompt1,chart,single_number,"What was the total weight, in kilograms, of recycled materials collected by Class A throughout the week (from Monday to Friday)?",175,[2500],40.0
+prompt1,chart,single_number,"Calculate the mean number of books read by Class A per year group, based on the data in the chart. Give your answer to one decimal place if necessary.",29.2,4.8,40.0
+prompt1,chart,single_number,"Calculate the angle, in degrees, of the sector representing 'Fish & Chips' in the pie chart. Give your answer to one decimal place.",123.4,25.7,50.0
+prompt1,chart,text,"Based on the Sports Day Points Scored by Each House Team chart, calculate the total points for each house team (Class A + Class B) and then state which house team scored the highest overall total.",Tiger House,"[Class A: 134 + 120 = 254, Class B: 118 +",18.181818181818176
+prompt1,chart,single_number,The pie chart displays the average attendance for the After-School Art Club over seven months. Calculate the angle of the sector that represents the attendance in September. Give your answer to one decimal place.,71.1,34.3,33.333333333333336
+prompt1,chart,single_number,What is the total number of pupils who chose Art as their favourite school subject across both Class A and Class B?,123,[25],50.0
+prompt1,chart,single_number,"Using the information provided, what percentage of the total weight of recycled materials collected by Class A was collected on Monday? Give your answer to the nearest whole percentage.",38,60,0.0
+prompt1,chart,single_number,What percentage of the total books read in the monthly reading challenge were read by Year 8? Give your answer to one decimal place.,28.5,45.1,40.0
+prompt1,chart,single_number,What is the total number of pupils in Class A whose favourite school lunch option is shown in the chart for this week?,348,[25],0.0
+prompt1,angle,single_number,The diagram displays an angle. What is the size of the angle that would be needed to complete a full rotation (360 degrees) from this position?,176,180,50.0
+prompt1,angle,mcq_single,The diagram displays an angle. What type of angle is indicated by the arc?,Reflex angle,C,0.0
+prompt1,angle,single_number,The diagram displays a reflex angle measuring 306°. Calculate the size of the corresponding interior angle that shares the same vertex.,54,72,0.0
+prompt1,angle,single_number,What is the size of the reflex angle corresponding to the angle shown in the diagram?,312,90,0.0
+prompt1,angle,single_number,"The diagram displays an angle. Given the inner angle shown, calculate the measure of the reflex angle.",184,360,0.0
+prompt1,angle,single_number,The diagram shows an angle. What is the measure of the reflex angle?,246,360,50.0
+prompt1,angle,single_number,The diagram shows an angle measuring 258°. What is the size of the angle required to complete a full turn?,102,360,50.0
+prompt1,angle,single_number,The diagram shows an angle measuring 219°. Calculate the size of the smaller angle that completes a full turn at the vertex.,141,360,0.0
+prompt1,angle,single_number,The diagram shows an angle that measures 238°. Calculate the size of the remaining angle at the point that would complete a full turn.,122,40,0.0
+prompt1,angle,single_number,The diagram displays an angle measuring 238°. Calculate the size of the angle that would complete a full rotation with the angle shown.,122,360,0.0
+prompt1,angle,single_number,"The diagram displays an acute angle and its corresponding reflex angle, with their values clearly labelled. What is the positive difference between the reflex angle and the acute angle, in degrees?",198,360,0.0
+prompt1,angle,single_number,The diagram displays an angle. Calculate the size of the reflex angle.,252,360,0.0
+prompt1,angle,single_number,The diagram shows an angle with an inner arc. The value displayed represents the measure of the reflex angle. What is the measure of the interior angle?,70,120,66.66666666666667
+prompt1,angle,single_number,The diagram shows an angle measuring 40°. What is the measure of the reflex angle associated with this angle?,320,360,66.66666666666667
+prompt1,angle,single_number,The diagram shows an angle measuring 317 degrees. Calculate the size of the other angle formed by the same two rays at the vertex.,43,47,66.66666666666667
+prompt1,angle,single_number,The diagram displays an angle. Calculate the size of the reflex angle that corresponds to the angle shown.,252,360,0.0
+prompt1,angle,single_number,The diagram shows an angle measuring 199°. Calculate the size of the reflex angle formed by the remaining portion around the point.,161,359,0.0
+prompt1,angle,single_number,"In the diagram, an angle is indicated by an inner arc. The remaining angle, which completes a full turn, is labelled with its value. Calculate the size, in degrees, of the angle indicated by the inner arc.",262,36,50.0
+prompt1,angle,single_number,The diagram shows an angle. Calculate the size of the reflex angle associated with the angle shown.,199,360,0.0
+prompt1,angle,mcq_single,The diagram displays an angle that measures 215°. What type of angle is this?,Reflex angle,C,0.0
+prompt1,angle,single_number,The diagram shows an angle measuring 232°. What is the size of the unmarked angle that would complete a full rotation?,128,48,66.66666666666667
+prompt1,angle,single_number,The diagram shows an angle and its corresponding reflex angle. The measure of the reflex angle is displayed. Calculate the measure of the acute angle shown.,20,180,66.66666666666667
+prompt1,angle,single_number,"The diagram displays a reflex angle with its value clearly labelled. An inner arc indicates the corresponding acute angle. What is the size, in degrees, of the acute angle?",5,90,0.0
+prompt1,angle,single_number,"In the diagram, the reflex angle is clearly marked with its value. Calculate the measure of the unlabelled interior angle.",151,72,0.0
+prompt1,angle,single_number,"What is the size, in degrees, of the angle shown in the diagram?",130,120,66.66666666666667
+prompt1,angle,mcq_single,"The diagram displays two angles, one measuring 339° and the other 21°. Which of the following statements about these angles is correct?",The 339° angle is a reflex angle.,C,0.0
+prompt1,angle,single_number,"The diagram displays an angle measuring 163°. If this angle was positioned on a straight line, what would be the measure, in degrees, of the adjacent angle required to complete the straight line?",17,360 - 163,50.0
+prompt1,angle,single_number,The diagram shows an angle with an inner measure of 1 degree. What is the measure of the reflex angle indicated by the outer arc?,359,361,50.0
+prompt1,angle,mcq_single,"The diagram displays an angle that measures 343 degrees, marked with an arc. Another angle of 17 degrees is also shown, without an arc. Which statement accurately describes the 343-degree angle?",It is a reflex angle.,C,0.0
+prompt1,angle,single_number,The diagram shows an angle of 26°. What is the size of the reflex angle?,334,152,0.0
+prompt1,angle,single_number,The diagram displays an angle. What is the measure of the reflex angle?,190,360,50.0
+prompt1,angle,single_number,The diagram shows an angle with an outer measure of 194°. Calculate the measure of the inner angle.,166,134°,50.0
+prompt1,angle,single_number,"The diagram displays an angle measuring 248 degrees. What is the size, in degrees, of the angle that completes a full rotation with the angle shown?",112,360,0.0
+prompt1,angle,single_number,"The diagram displays an angle with its inner arc indicated, and the value of its reflex angle (outer angle) given. Calculate the size, in degrees, of the inner angle.",169,120,50.0
+prompt1,angle,single_number,What is the supplementary angle to the angle shown in the diagram?,123,180,50.0
+prompt1,angle,single_number,The diagram displays an angle of 329 degrees. Calculate the size of the unlabelled interior angle.,31,-51,66.66666666666667
+prompt1,angle,single_number,"The diagram displays an angle of 292 degrees, indicated by the outer arc and its value. Calculate the measure of the interior angle that, when added to the given angle, completes a full turn.",68,48,66.66666666666667
+prompt1,angle,mcq_single,Classify the inner angle shown in the diagram based on its size.,Obtuse,C,0.0
+prompt1,angle,single_number,The diagram displays an angle measuring 105°. What is the size of the reflex angle?,255,210,50.0
+prompt2,datatables,single_number,"Using the data provided in the table, calculate the range of rainfall recorded for the four cities. Give your answer in mm.",32,[40 - 120],50.0
+prompt2,datatables,text,"If one pupil is chosen at random from those surveyed, what is the probability that their favourite sport is Rugby? Express your answer as a fraction in its simplest form.",3/20,1/5,40.0
+prompt2,datatables,text,"Calculate the mean commute time for each person across the four months. Based on your calculations, which person had the shortest mean commute time?",Charlie,"[25, 30, 20, 22]",0.0
+prompt2,datatables,text,A pupil is chosen at random from those who participated in the survey. What is the probability that their favourite sport is either Rugby or Swimming? Give your answer as a fraction in its simplest form.,5/16,1/3,40.0
+prompt2,datatables,text,"Based on the data provided in the table, which student achieved the highest average score across all three subjects (Maths, English, and Science)?",Eve,"[Student A: 85, Student B: 78, Student C: 92, Student",33.333333333333336
+prompt2,datatables,single_number,What percentage of the total annual revenue for 'The Sweet Spot' Cafe was generated in the month with the highest 'Total Revenue (£)'? Round your answer to one decimal place.,10.0,45.1,66.66666666666667
+prompt2,datatables,single_number,The table shows the number of pets owned by a group of Year 10 students. Calculate the mean number of pets per student. Give your answer to one decimal place.,2.1,4.8,40.0
+prompt2,datatables,text,"For each exam component, calculate the average mark as a percentage of the maximum mark. Which component achieved the highest average percentage mark?",Component 3,[85%],0.0
+prompt2,datatables,single_number,"If a student is chosen at random from the group, what is the probability that they achieved an 'A' grade? Express your answer as a fraction in its simplest form.",2/7,1/5,40.0
+prompt2,datatables,single_number,Calculate the overall average order value for the 6 months shown in the table. Give your answer to the nearest penny.,43.37,2.55,28.57142857142857
+prompt2,datatables,single_number,A Year 10 pupil is chosen at random from the group of girls. What is the probability that her favourite hobby is Art?,0.3,1/5,0.0
+prompt2,datatables,text,"A survey was conducted among Year 10 pupils to find out their favourite sports. The results are shown in the table. If a pupil is chosen at random from those surveyed, what is the probability that their favourite sport is either Swimming or Athletics? Give your answer as a fraction in its simplest form.",21/50,[5/15],66.66666666666667
+prompt2,datatables,single_number,Calculate the percentage increase in 'Total Sales (£)' from January to June. Round your answer to one decimal place.,16.0,6.2,66.66666666666667
+prompt2,datatables,single_number,Calculate the percentage increase in 'Total Units Sold' from January to May. Round your answer to one decimal place.,13.3,6.1,50.0
+prompt2,datatables,single_number,"Using the provided data, estimate the mean daily commute time for a Year 10 student, in minutes. Give your answer to one decimal place.",21.4,2.8,66.66666666666667
+prompt2,datatables,text,"Using the data provided in the table, determine which student had the longest average (mean) commute time over the four months (January to April).",Ben,[3.5],0.0
+prompt2,datatables,mcq_single,"A school survey was conducted to find out pupils' favourite sports, and the results are shown in the table. If a pupil is chosen at random from those surveyed, what is the probability that their favourite sport is Football? Select the fully simplified fraction.",9/25,C,0.0
+prompt2,datatables,text,A student is chosen at random from those surveyed in the 'Favourite Sports Survey'. What is the probability that the student prefers a sport other than Football? Give your answer as a fraction in its simplest form.,11/18,3/5,33.333333333333336
+prompt2,datatables,single_number,"For the month of February, what was the percentage of units returned compared to the total units sold? Give your answer to one decimal place.",5.0,0.1,0.0
+prompt2,datatables,text,"Based on the data provided, if one of Team D's matches is selected at random, what is the probability that Team D drew that match? Express your answer as a fraction in its simplest form.",7/25,1/6,40.0
+prompt2,datatables,mcq_single,"Based on the data for the number of goals scored by each team, which team, on average, scores more goals per match?",Team A,C,0.0
+prompt2,datatables,text,"If a doughnut was randomly selected from all the doughnuts sold on Saturday, what is the probability that it was a Sprinkle doughnut? Express your answer as a fraction in its simplest form.",6/35,1/5,66.66666666666667
+prompt2,datatables,single_number,"The table below shows the number of goals scored by different football teams in a season. Using the data, calculate an estimate for the mean number of goals scored per team. Give your answer to two decimal places.",5.95,16.8,33.333333333333336
+prompt2,datatables,text,"A student is chosen at random from those surveyed. Using the data in the table, what is the probability that their favourite subject is Science or PE? Give your answer as a fraction in its simplest form.",31/68,[5/10],66.66666666666667
+prompt2,datatables,text,"Using the data from the 'Results of a School Science Experiment' table, calculate the mean reaction time for experiments using an 'Acid' solution and the mean reaction time for experiments using an 'Alkali' solution. State both mean values, rounded to one decimal place where appropriate, and conclude which type of solution generally leads to a faster reaction time.",Mean reaction time for Acid solutions: 11.5 seconds. Mean reaction time for Alkali solutions: 14.2 seconds. Acid solutions generally lead to a faster reaction time.,Acid solution mean reaction time: 2.4 seconds,68.65671641791045
+prompt2,datatables,text,"Based on the data provided in the table, what is the probability that a randomly selected student from this group passed the Maths Test? Express your answer as a fraction in its simplest form.",4/5,[3/10],40.0
+prompt2,datatables,text,"Based on the survey results shown, if one pupil is chosen at random from all those surveyed, what is the probability that their favourite sport is Swimming? Express your answer as a fraction in its simplest form.",3/20,1/5,40.0
+prompt2,datatables,single_number,"Using the provided frequency table, calculate the mean score for the Maths test. Give your answer to one decimal place.",26.5,16.8,57.14285714285714
+prompt2,datatables,single_number,"Using the provided data table, calculate the mean average temperature for the year. Give your answer to one decimal place.",10.1,17.4,57.14285714285714
+prompt2,datatables,single_number,"Using the 'Average Reaction Time (seconds)' column from the table, calculate the median average reaction time for all participants. Give your answer to three decimal places.",0.29,0.157,66.66666666666667
+prompt2,datatables,text,A student is chosen at random from all the student groups combined. What is the probability that the student chosen is a girl? Express your answer as a fraction in its simplest form.,4/13,1/2,40.0
+prompt2,datatables,text,"A student is chosen at random from those who participated in the survey. Using the data in the table titled 'Student Survey: Favourite Sport and Gender', what is the probability that the student is female or prefers Football? Give your answer as a fraction in its simplest form.",19/25,[5/8],50.0
+prompt2,datatables,text,"Using the table provided, what is the probability that a randomly selected student is a Year 10 student who prefers the Drama Club? Express your answer as a fraction in its simplest form.",6/35,1/4,40.0
+prompt2,datatables,text,"A student is chosen at random from the Year 10 group. Using the survey results shown, what is the probability that their favourite sport is Rugby? Express your answer as a simplified fraction.",7/43,1/5,40.0
+prompt2,datatables,single_number,The table below shows the number of pets owned by a group of students. Calculate the mean number of pets owned per student. Give your answer to two decimal places.,2.13,4.83,57.14285714285714
+prompt2,datatables,text,"A student is chosen at random from those surveyed. Given that the student chosen is a boy, what is the probability that Science is their favourite subject? Express your answer as a fraction in its simplest form.",3/7,1/2,40.0
+prompt2,datatables,single_number,"The table shows the time a pupil spent on different activities during a day. Calculate the median time spent on these activities, in minutes.",60,[92.5],0.0
+prompt2,datatables,single_number,"The table displays the first five terms of a sequence. Following this pattern, what is the value of the 10th term in the sequence?",41,17,66.66666666666667
+prompt2,datatables,single_number,"Using the sequence of values provided in the table, what is the value of the 15th term?",77,37,66.66666666666667
+prompt2,datatables,single_number,"The table shows the amount of money saved each month. Assuming this pattern of savings continues, calculate the total amount of money saved after 12 months.",630,"2,000",50.0
+prompt2,datatables,text,The table displays the first five terms of a sequence. Determine the rule for the nth term of this sequence.,4n + 1,[2n - 1],66.66666666666667
+prompt2,datatables,text,The table shows the first five terms of a sequence. Determine the rule for the nth term (T_n) of this sequence.,T_n = 4n + 1,T_n = 3n^2 - 2n + 1,72.72727272727272
+prompt2,datatables,single_number,"Based on the data provided in the table, determine the 10th term of the sequence.",59,37,0.0
+prompt2,datatables,text,The table shows the first five terms of a sequence. Find the nth term rule for this sequence.,4n + 1,2n - 1,66.66666666666667
+prompt2,datatables,single_number,The table shows the first five terms of a sequence. What is the value of the 10th term in this sequence?,43,7,0.0
+prompt2,datatables,single_number,"The table below displays the first five terms of a sequence.
+
+| Term Number (n) | Term Value (T_n) |
+|---|---|
+| 1 | 5 |
+| 2 | 9 |
+| 3 | 13 |
+| 4 | 17 |
+| 5 | 21 |
+
+What is the 10th term of this sequence?",41,37,0.0
+prompt2,datatables,text,"The table displays the first five terms of a sequence. Using the data provided, determine the formula for the nth term of this sequence.",4n + 1,2n - 3,57.14285714285714
+prompt2,datatables,single_number,The table shows the first five terms of a sequence. What is the value of the 10th term in this sequence?,59,7,0.0
+prompt2,datatables,text,The table displays the first five terms of Sequence P. Determine the nth term rule for Sequence P.,4n - 1,a_n = 2n + 1,66.66666666666667
+prompt2,datatables,single_number,"Based on the pattern shown in the table, how many squares would be in Figure 10?",21,4,0.0
+prompt2,datatables,text,"Using the data presented in the table, find the expression for the nth term of Sequence 2.",2n^2,2n + 1,66.66666666666667
+prompt2,datatables,single_number,"Based on the patterns in the table, what would be the Total Number of Tiles for Pattern Number 8?",33,24,0.0
+prompt2,datatables,text,The table displays the first five terms of a sequence. Determine the algebraic expression for the nth term (Tn) of this sequence.,n^2 + 2n + 2,2Tn + 3 = n^2 + 1,73.6842105263158
+prompt2,datatables,single_number,"The table displays the first five terms of a numerical sequence. Following this pattern, what will be the value of the 12th term?",38,7,0.0
+prompt2,datatables,single_number,"The table below shows the first five terms of a sequence. 
+
+| Term Number (n) | Term Value (T_n) |
+|-------------------|------------------|
+| 1                 | 5                |
+| 2                 | 9                |
+| 3                 | 13               |
+| 4                 | 17               |
+| 5                 | 21               |
+
+Based on this information, what is the value of the 20th term in the sequence?",81,37,0.0
+prompt2,datatables,text,"The table shows the amount of money saved each month. Assuming this pattern continues, write down an expression in terms of 'n' for the savings in the nth month, where n=1 represents January.",15n + 35,2n + 1,50.0
+prompt2,datatables,single_number,"The table below shows the first five terms of a sequence. What is the value of the 8th term in this sequence?
+
+| Term Number | Term Value |
+|-------------|------------|
+| 1           | 4          |
+| 2           | 7          |
+| 3           | 10         |
+| 4           | 13         |
+| 5           | 16         |",25,17,0.0
+prompt2,datatables,single_number,The table shows the first five terms of a sequence. What is the value of the 10th term in this sequence?,41,[62],0.0
+prompt2,datatables,text,Determine the formula for the nth term (V) of the sequence shown in the table.,V = 5n + 2,V = 3n^2 - 2n + 1,66.66666666666667
+prompt2,datatables,single_number,"Based on the patterns shown in the table, what is the total number of tiles required for Pattern 5?",81,240,0.0
+prompt2,datatables,text,The table displays the first five terms of a sequence. Determine the nth term rule for this sequence.,4n + 1,a_n = 3n^2 - 4,57.14285714285714
+prompt2,datatables,single_number,The table shows the first five terms of a sequence. What is the 10th term of this sequence?,41,[62],0.0
+prompt2,datatables,text,The table displays the first five terms of a sequence. Determine the algebraic rule (nth term) for this sequence.,3n + 2,[2n - 1],57.14285714285714
+prompt2,datatables,single_number,"Using the data in the table, determine the value of the 8th term in the sequence labelled 'Term 2'.",68,4,0.0
+prompt2,datatables,single_number,"The table shows the first five terms of a sequence. Using the pattern, what is the value of the 10th term (T_10) in this sequence?",43,2,0.0
+prompt2,datatables,single_number,"Based on the pattern shown in the table, calculate the total number of matchsticks required for Figure Number 10.",21,64,0.0
+prompt2,datatables,single_number,"The table shows the amount of money saved each month. Assuming this pattern of savings continues, how much money will be saved in Month 10?",275,[30],0.0
+prompt2,datatables,text,The table shows the first five terms of a number sequence. What is the rule for the nth term of this sequence?,4n + 1,[an + 3n],57.14285714285714
+prompt2,datatables,single_number,"The table shows the first few terms of a sequence. Following the pattern, determine the value of 'y'.",29,4,0.0
+prompt2,datatables,text,"The table shows the amount of money saved each month. Assuming this pattern continues, write down a formula, in terms of 'n', for the amount of money saved in the nth month.",15n + 35,2n(n+1),40.0
+prompt2,datatables,text,"The table below shows the first five terms of a linear sequence. Find an expression, in terms of n, for the nth term of this sequence.",4n + 1,2n - 3,57.14285714285714
+prompt2,datatables,text,"The table displays the first five terms of a numerical sequence. Determine the rule for the nth term, `V_n`, of this sequence. Express your answer in the form `an + b`.",4n + 1,2n - 3,57.14285714285714
+prompt2,datatables,text,The table below shows the first four terms of a sequence. Determine the formula for the nth term of this sequence.,4n + 1,2n - 3,57.14285714285714
+prompt2,datatables,single_number,"Examine the sequence presented in the 'Term 4' column of the table. If this pattern continues, what will be the value of the 7th term in this sequence?",49,17,0.0
+prompt2,chart,single_number,"A bar chart shows the results of a survey asking Year 10 students about their favourite school subject. The number of students who chose each subject is displayed as follows: English (45 students), Mathematics (60 students), Science (50 students), History (25 students), Art (20 students). If a student is chosen at random from those surveyed, what is the probability that their favourite subject is Mathematics? Give your answer as a simplified fraction.",6/20,1/5,40.0
+prompt2,chart,single_number,"The cumulative frequency graph below shows the scores of 100 students in a Mathematics test. The data points used to construct the graph are:
+(0, 0), (10, 5), (20, 15), (30, 35), (40, 60), (50, 85), (60, 95), (70, 100).
+Using the graph (and assuming linear interpolation between plotted points), calculate the interquartile range of the test scores.",21,45,0.0
+prompt2,chart,text,In which quarter were the total sales for all product categories combined the highest?,Q4,[Q2],66.66666666666667
+prompt2,chart,text,"The bar chart shows the grades achieved by Year 10 pupils in a mathematics test. Based on the data presented in this chart, what is the probability that a randomly chosen pupil achieved a grade of B or higher? Give your answer as a simplified fraction.",23/60,[5/9],33.333333333333336
+prompt2,chart,text,The chart displays the number of students who chose each sport as their favourite. What is the probability that a randomly selected student from this group prefers Football? Express your answer as a fraction in its simplest form.,3/10,6/15,40.0
+prompt2,chart,text,"The bar chart displays the number of boys and girls who opted for different subjects. If a student is chosen at random from all the students represented in the chart, what is the probability that the chosen student is a boy who opted for Maths? Express your answer as a simplified fraction.",9/52,1/5,66.66666666666667
+prompt2,chart,single_number,"Based on the provided data for Company A's quarterly profits in 2022, what was the percentage increase in profit from Quarter 3 to Quarter 4?",80,2.5,0.0
+prompt2,chart,single_number,"A frequency polygon displays the daily commute times (in minutes) for a group of Year 10 students. The data used to construct the chart is as follows:
+- 0-10 minutes: 5 students
+- 10-20 minutes: 12 students
+- 20-30 minutes: 18 students
+- 30-40 minutes: 10 students
+- 40-50 minutes: 3 students
+
+Based on this data, how many students have a daily commute time of 20 minutes or more?",31,25,0.0
+prompt2,chart,text,"The bar chart displays the average monthly rainfall in Belfast. If a month is chosen at random, what is the probability that its rainfall was less than 70mm? Express your answer as a fraction in its simplest form.",1/4,3/5,40.0
+prompt2,chart,single_number,"Based on the chart, what is the angle, in degrees, of the sector representing students who use 'Car' as their mode of transport?",108,45,0.0
+prompt2,chart,text,"A survey was conducted among Year 10 pupils to find out their favourite sports. The results are displayed in the bar chart below.
+
+Favourite Sports Survey Results:
+- Football: 15 pupils
+- Basketball: 10 pupils
+- Rugby: 7 pupils
+- Hockey: 8 pupils
+- Swimming: 12 pupils
+
+If a pupil is chosen at random from this group, what is the probability that their favourite sport is Football? Express your answer as a fraction in its simplest form.",15/52,3/20,57.14285714285714
+prompt2,chart,single_number,What percentage of the total students represented in the chart chose Physics? Give your answer rounded to one decimal place.,15.4,85.7,57.14285714285714
+prompt2,chart,text,A Year 10 student is selected at random from the 360 students surveyed about their favourite school subjects. What is the probability that their favourite subject is History? Express your answer as a fraction in its simplest form.,3/20,1/360,57.14285714285714
+prompt2,chart,single_number,The data provided represents the 'Daily Commute Times of Employees' in a frequency polygon. How many employees have a commute time of less than 30 minutes?,24,6,0.0
+prompt2,chart,text,The bar chart displays the favourite sports of a group of Year 10 students. What is the probability that a randomly selected student chose Rugby or Basketball as their favourite sport? Give your answer as a fraction in its simplest form.,9/26,[5/15],40.0
+prompt2,chart,single_number,"Based on the chart, what was the difference between the highest and lowest average monthly temperatures recorded in Belfast during 2023? Give your answer to one decimal place.",9.7,6.8,40.0
+prompt2,chart,single_number,"A pie chart illustrates the favourite sports of students. Based on the provided data, what is the angle, in degrees, of the sector representing 'Basketball'?",72,45,0.0
+prompt2,chart,single_number,"Based on the chart, calculate the mean (average) science test score for Class A across the four terms. Express your answer as a percentage.",72.5,76.25,66.66666666666667
+prompt2,chart,single_number,"The pie chart represents the favourite subjects of a group of Year 10 students. Based on the data provided, calculate the angle, in degrees, of the sector that represents 'Maths'.",120,45,0.0
+prompt2,chart,text,"Based on the chart 'Favourite Sports in Year 10', what is the probability that a randomly chosen student prefers Basketball? Express your answer as a fraction in its simplest form.",8/45,1/5,66.66666666666667
+prompt2,chart,text,"A student is chosen at random from those who participated in the survey on favourite sports, as shown in the chart. What is the probability that the student's favourite sport is either Basketball or Rugby? Express your answer as a fraction in its simplest form.",17/40,[5/15],66.66666666666667
+prompt2,chart,single_number,"The histogram displays the daily commute times of a group of employees. Based on the data shown, what is the estimated mean commute time in minutes?",24.6,45,50.0
+prompt2,chart,text,"Based on the chart, if one student is selected at random from all the students surveyed, what is the probability that the student is a girl whose favourite sport is Swimming? Give your answer as a fraction in its simplest form.",5/34,1/6,40.0
+prompt2,chart,text,"The bar chart displays the favourite ice cream flavours of a group of Year 10 students. If one student is selected at random from this group, what is the probability that their favourite flavour is Chocolate? Express your answer as a simplified fraction.",2/7,1/3,40.0
+prompt2,chart,single_number,Calculate the percentage increase in sales for 'Laptops' from January to March. Round your answer to one decimal place.,46.7,6.1,66.66666666666667
+prompt2,chart,text,"The pie chart shows the favourite colours of a group of students. If a student is chosen at random from this group, what is the probability that their favourite colour is either Red or Purple? Express your answer as a fraction in its simplest form.",2/5,[5/10],50.0
+prompt2,chart,text,The chart displays the favourite sports chosen by a group of Year 10 students. What is the probability that a randomly selected student from this group chose Football as their favourite sport? Express your answer as a fraction in its simplest form.,1/3,3/8,50.0
+prompt2,chart,text,"The bar chart shows the number of students participating in various after-school clubs. If a student is selected at random from all students who participate in these clubs, what is the probability that the student is in the Science club? Express your answer as a fraction in its simplest form.",2/9,1/5,40.0
+prompt2,chart,text,"The bar chart displays the favourite fruit of a group of pupils. If one pupil is selected at random from this group, what is the probability that their favourite fruit is a Banana? Express your answer as a simplified fraction.",3/10,1/5,40.0
+prompt2,chart,single_number,"Using the line graph showing daily temperature readings in Belfast, determine the median daily temperature recorded during this week.",14,15,66.66666666666667
+prompt2,chart,single_number,"A pie chart displays the favourite sports of 240 Year 10 students. The data presented in the chart shows that 90 students prefer Football, 60 prefer Basketball, 45 prefer Swimming, 30 prefer Athletics, and 15 prefer Other sports. If a student is chosen at random from this group, what is the probability that their favourite sport is Basketball?",1/4,0.25,0.0
+prompt2,chart,text,"The bar chart displays the number of students participating in various after-school clubs. If a student is chosen at random from all the students participating in these clubs, what is the probability that the student is in the Sports club? Give your answer as a fraction in its simplest form.",7/23,1/5,40.0
+prompt2,chart,single_number,"Sequence P is represented in the chart, showing the Term Number on the x-axis and the Term Value on the y-axis. If this pattern continues, what will be the value of the 10th term in Sequence P?",32,23,66.66666666666667
+prompt2,chart,single_number,"The chart displays the first 8 terms of an arithmetic sequence, 'Sequence A'. What is the value of the 15th term of Sequence A?",59,17,0.0
+prompt2,chart,single_number,"Using the data presented in the chart for Sequence P, determine the value of its 12th term.",37,4,0.0
+prompt2,chart,single_number,"Based on the pattern shown in the 'Growth of a Plant Over Several Weeks' chart, what would be the expected height of the plant in Week 10?",32,[15.5],0.0
+prompt2,chart,single_number,"The chart displays the first four terms of a sequence. If the pattern continues, what is the value of the 10th term in this sequence?",46,24,66.66666666666667
+prompt2,chart,single_number,"The line chart displays several sequences. Carefully examine Sequence B, paying close attention to its term values (Tn) as the term number (n) increases. Following the pattern shown in the chart, what is the value of the 10th term for Sequence B?",100,17,66.66666666666667
+prompt2,chart,single_number,"Based on the pattern shown in the chart for Student B's number of books read, if they continue this trend, how many books would Student B be expected to read in Week 6?",17,4,0.0
+prompt2,chart,single_number,"The chart displays the first five terms of an arithmetic sequence. Using the data presented in the chart, what is the value of the 20th term in this sequence?",59,12,0.0
+prompt2,chart,text,"The chart displays four different sequences. For Series 4, determine the rule for the nth term, T_n.",T_n = n^2,2n + 1,57.14285714285714
+prompt2,chart,text,"The chart displays the first five terms of a sequence. Using the data from the chart, what is the formula for the nth term of this sequence?",4n - 1,2n - 3,72.72727272727273
+prompt2,chart,single_number,"The chart displays the height of a plant measured weekly for 5 weeks. Assuming the plant continues to grow following the same pattern, what would be the predicted height of the plant, in cm, at Week 6?",22,[25],66.66666666666667
+prompt2,chart,single_number,The chart displays the first five terms for Sequence 1 and Sequence 2. Calculate the 8th term for Sequence 1 and the 8th term for Sequence 2. What is the sum of these two 8th terms?,95,4,0.0
+prompt2,chart,single_number,"Based on the chart, if the pattern continues for Sequence B, what will be the value of the 6th term?",64,8,0.0
+prompt2,chart,text,The chart displays the first five terms of a sequence. Determine the formula for the nth term of this sequence.,4n - 1,a_n = 3n^2 - 2n + 1,66.66666666666667
+prompt2,chart,single_number,"The line chart shows the number of items produced each day over 5 days. Assuming the pattern continues, how many items will be produced on Day 8?",33,17,0.0
+prompt2,chart,single_number,"The chart 'Number of Books Read Per Month' displays a sequence of books read each month. If this pattern continues, how many books would be read in July?",17,4,0.0
+prompt2,chart,single_number,"The bar chart shows the number of books read by Year 10 pupils each month. If the trend shown in the chart continues, how many books would the pupils read in August?",26,45,0.0
+prompt2,chart,text,"The chart displays the first six terms of two sequences. For 'Sequence B', determine the algebraic rule for the nth term.",n^2,2n - 1,50.0
+prompt2,chart,single_number,"The line chart illustrates the growth of a plant over 6 weeks. Assuming the plant continues to grow following the same arithmetic sequence, what will be the height of the plant in Week 8?",16,24,0.0
+prompt2,chart,single_number,"Based on the 'Growth of a Plant Over Weeks' chart, Plant B's height follows a specific sequence. If Plant B continues to grow according to this pattern, what will its height be in Week 8?",256,17,0.0
+prompt2,chart,single_number,"Based on the 'Sequence A and Sequence B Terms' chart, what is the value of the 8th term in Sequence B?",256,17,0.0
+prompt2,chart,text,"The chart displays the first six terms of two sequences. For Sequence A, determine the rule for the nth term.",4n + 1,2n,50.0
+prompt2,chart,single_number,"A pattern of triangles is constructed using matches. The chart shows the number of matches required for a certain number of triangles. If the pattern continues, how many matches would be needed to make 15 triangles?",31,24,0.0
+prompt2,chart,single_number,The chart displays the first five terms of a sequence. What is the value of the 12th term in this sequence?,47,2,0.0
+prompt2,chart,single_number,"The following numbers represent the first five terms of a sequence: 8, 11, 14, 17, 20. If this pattern continues, what is the value of the 10th term in this sequence?",35,29,0.0
+prompt2,chart,text,"The points displayed in the chart represent the terms of a sequence. If 'x' represents the term number (n) and 'y' represents the value of the nth term (T_n), what is the formula for the nth term of this sequence?",T_n = 4n - 1,T_n = 2n^2 - 5n + 3,66.66666666666667
+prompt2,chart,text,"The following data represents the first five terms of an arithmetic sequence: 5, 9, 13, 17, 21. What is the rule for the nth term of this sequence?",4n + 1,a_n = 5 + (n - 1) * 4,57.14285714285714
+prompt2,chart,single_number,"The chart displays the first five terms for three different sequences. Look carefully at Sequence B. If this pattern continues, what would be the value of the 7th term of Sequence B?",192,17,66.66666666666667
+prompt2,chart,text,"Based on the data displayed in the chart for 'Sequence A', identify if it is an arithmetic or geometric sequence, and then calculate the value of its 7th term. State your answer in the format 'Type, Value'.","Arithmetic, 23","Geometric, 2",73.6842105263158
+prompt2,chart,single_number,The chart displays the first five terms of a sequence. What is the value of the 7th term in this sequence?,27,17,66.66666666666667
+prompt2,chart,single_number,"The chart shows the animal population in a wildlife reserve from 2010 to 2014. If the population continues to grow following the same arithmetic pattern, what will be the animal population in the year 2018?",220,[246],50.0
+prompt2,chart,single_number,Observe the 'Growth of Two Sequences' chart. What would be the value of the 7th term for Sequence A?,40,17,0.0
+prompt2,chart,single_number,"Based on the provided chart for Sequence A, which shows the Term Value against the Term Number, what is the value of the 10th term in the sequence?",29,4,0.0
+prompt2,chart,mcq_single,The chart displays three sequences. Which of the given options correctly represents the formula for the nth term of Sequence C?,3n - 2,A,0.0
+prompt2,chart,text,"Based on the 'Growth of a Plant Over Weeks' chart, determine the formula for the plant's height, H (in cm), in terms of the week number, n.",H = 3n + 2,H = 10n + 5,66.66666666666667
+prompt2,chart,single_number,"The line chart displays the number of books Class 10A read over 5 weeks. If the pattern of books read continues, how many books would Class 10A read in Week 8?",26,16,66.66666666666667
+prompt2,chart,single_number,What was the overall change in temperature for Classroom A between 8:00 AM and 2:00 PM? Give your answer in degrees Celsius (°C).,2.5,-17,0.0
+prompt2,chart,single_number,"Based on the provided rainfall data, what is the difference in rainfall (in mm) between the month with the highest recorded rainfall and the month with the lowest recorded rainfall?",50,[246 - 24 = 222],0.0
+prompt2,chart,single_number,"Based on the provided data, calculate the difference between the highest and lowest monthly rainfall recorded in millimetres (mm).",60,44,0.0
+prompt2,chart,single_number,"Based on the provided chart showing average monthly rainfall in Belfast, calculate the difference in average monthly rainfall (in mm) between the wettest month and the driest month during the period from January to June.",25,44,0.0
+prompt2,chart,single_number,"Using the 'Daily Water Consumption in Litres' bar chart, calculate the total volume of water consumed from Wednesday to Friday, inclusive. Give your answer in litres.",8.7,[240],0.0
+prompt2,chart,single_number,"Using the 'Daily Water Consumption' chart, calculate the total volume of water consumed throughout the entire week, from Monday to Sunday. Give your answer in litres.",13.3,"[1,320,000]",66.66666666666667
+prompt2,chart,single_number,"A delivery driver completed a journey by first travelling along Route D, and then immediately after, along Route A. Using the chart, calculate the total distance, in kilometres, covered by the driver for this journey.",660,[215 + 120],50.0
+prompt2,chart,single_number,"Based on the chart, what was the total rainfall recorded in Belfast from Monday to Friday?",26.0,0,0.0
+prompt2,chart,single_number,"Using the 'Daily Rainfall in Belfast (October 2023)' chart, calculate the mean daily rainfall for the first seven days of October. Give your answer in millimetres (mm) rounded to one decimal place.",5.3,4.8,40.0
+prompt2,chart,single_number,"Using the information presented in the bar chart, calculate the total length of the Wooden Plank and the Metal Pipe. Express your answer in metres.",2.05,24,66.66666666666667
+prompt2,chart,single_number,"Using the provided line chart showing temperature readings in Belfast, what was the largest increase in temperature, in °C, recorded between any two consecutive hourly readings?",1.5,8,0.0
+prompt2,chart,single_number,"Based on the provided chart, calculate the range of the average monthly rainfall (in mm) across the listed cities.",17,45,0.0
+prompt2,chart,single_number,"Using the daily rainfall data provided in the chart, calculate the total rainfall in Belfast for the entire week. Give your answer in millimetres (mm).",76.7,[246],40.0
+prompt2,chart,single_number,"What is the total length of the Wood, Plastic, and Fabric materials combined, expressed in metres?",3.6,[15],0.0
+prompt2,chart,single_number,"The bar chart shows the number of people reached by a road safety campaign in different regions, measured in thousands. Using this data, calculate what percentage of the *total* number of people reached by the campaign across all regions was in Belfast. Round your final answer to one decimal place.",35.7,4.8,40.0
+prompt2,chart,single_number,"Using the bar chart provided, calculate the difference in the amount of paint (in litres) between the colour with the most paint remaining and the colour with the least paint remaining.",2.0,45,0.0
+prompt2,chart,single_number,"Using the provided line chart, what was the difference in degrees Celsius between the highest and lowest temperatures recorded in Belfast over the 24-hour period?",9,12,0.0
+prompt2,chart,single_number,"The chart shows the current heights of different trees in a garden. If the Willow tree grows an additional 50 centimetres next year, what will its new height be, in metres?",9.6,1.7,40.0
+prompt2,chart,single_number,"Based on the 'Daily Water Consumption' chart, calculate the total volume of water consumed throughout the entire week, from Monday to Sunday. Give your answer in litres.",15.7,[1680],40.0
+prompt2,chart,single_number,"The bar chart displays the daily rainfall, in millimetres (mm), recorded over one week. Calculate the difference between the highest amount of rainfall and the lowest amount of rainfall recorded during this week.",15,44,0.0
+prompt2,chart,single_number,"Using the average monthly rainfall data provided for Belfast, calculate the mean (average) monthly rainfall for the entire year. Give your answer in millimetres (mm) and round it to one decimal place if necessary.",82.5,4.8,50.0
+prompt2,chart,single_number,"Based on the data presented in the chart, what is the average speed of the journey in kilometres per hour (km/h)?",20,60,66.66666666666667
+prompt2,chart,single_number,"Based on the provided line chart, what is the difference between the highest temperature and the lowest temperature recorded in Belfast during the week?",5,12,0.0
+prompt2,chart,single_number,"Using the bar chart, calculate the range of temperatures recorded in Belfast for the week.",5,12,0.0
+prompt2,chart,single_number,"Based on the chart showing Northern Ireland Rainfall from January to June, calculate the total rainfall recorded over these six months. Express your answer in millimetres (mm).",530,[246.8],0.0
+prompt2,chart,single_number,"Using the chart, what is the difference between the highest and lowest average monthly rainfall recorded in Belfast during the first half of 2023?",25,[44.6],0.0
+prompt2,chart,single_number,"Using the bar chart showing daily temperature readings in Belfast, calculate the range of temperatures recorded over the week. State your answer in degrees Celsius.",5,12,0.0
+prompt2,chart,single_number,"Using the provided chart, calculate the difference in the total average rainfall between Belfast and Derry for the months of June, July, and August. Give your answer in millimetres.",20,[4.2 - 3.8],50.0
+prompt2,chart,single_number,"Using the 'Volume of Different Containers' chart, calculate how many times greater the volume of the Bucket is compared to the volume of the Jug.",4,8,0.0
+prompt2,chart,single_number,"Using the provided bar chart showing weekly rainfall in Belfast, calculate the average daily rainfall, in millimetres (mm), over the five days shown.",10,[7.2],0.0
+prompt2,chart,single_number,"Using the 'Daily Water Consumption' chart, calculate the average daily water consumed for the entire week. Give your answer in litres, rounded to one decimal place.",2.1,43.8,40.0
+prompt2,chart,single_number,"Using the provided bar chart showing monthly rainfall in Belfast for 2023, what is the difference in rainfall (in mm) between the wettest month and the driest month?",65,[246],66.66666666666667
+prompt2,chart,single_number,"Using the chart data provided, calculate the total length of the River Bann from its source to the Atlantic Ocean.",141.0,[approx. 120 miles],33.333333333333336
+prompt2,chart,single_number,"Based on the 'Temperature Change Over Time' chart, what was the greatest decrease in temperature recorded between any two consecutive hourly readings?",3,-8,0.0
+prompt2,chart,single_number,"Based on the bar chart, what was the total rainfall in Belfast over the four weeks shown?",110,[240],50.0
+prompt2,chart,single_number,The bar chart shows the daily rainfall in Belfast for the first seven days of October. Calculate the average daily rainfall for this period. Give your answer in millimetres (mm) to one decimal place.,6.5,4.6,50.0
+prompt2,chart,single_number,"The bar chart shows the volume of water collected in four different rain barrels (A, B, C, D) over a week. What is the difference in volume, in litres, between the rain barrel that collected the most water and the rain barrel that collected the least water?",27,24,66.66666666666667
+prompt2,chart,single_number,"Based on the provided bar chart, calculate the average monthly rainfall in Belfast for the three summer months: June, July, and August. Give your answer in millimetres (mm).",80,[120],66.66666666666667
+prompt2,chart,single_number,"Based on the 'Daily Temperature Readings in Belfast' chart, what is the difference between the highest and lowest temperatures recorded during the week?",5,12,0.0
+prompt2,chart,single_number,"Based on the provided bar chart, what is the difference in average annual rainfall between the city with the highest rainfall and the city with the lowest rainfall in Northern Ireland? Give your answer in millimeters (mm).",197,420,0.0
+prompt2,chart,single_number,The bar chart displays the daily water consumption for a week. Calculate the mean daily water consumption in litres for the entire week.,2.7,420,50.0
+prompt2,chart,single_number,"A gardener wants to calculate the total length of string needed to support both the tallest and the shortest plant shown in the chart. If the string needs to be exactly the height of each plant, what is the combined length of string required for these two plants, expressed in metres?",2.1,24,66.66666666666667
+prompt2,chart,single_number,"Using the provided chart showing monthly rainfall in Belfast, calculate the difference in rainfall (in mm) between the wettest month and the driest month.",60,124,0.0
+prompt2,angle,single_number,"The diagram shows two angles, A and B, on a straight line. Angle A measures x degrees, and Angle B measures 3x degrees. Using this information, calculate the value of x.",45,6,0.0
+prompt2,angle,single_number,"An angle diagram shows three angles: ∠ABC, ∠CBD, and ∠ABD. You are given that ∠ABC = 75° and ∠ABD = 130°. Angle ∠CBD is represented by 'x'. Given that point C lies within the angle ∠ABD, calculate the value of x in degrees.",55,35,66.66666666666667
+prompt2,angle,single_number,"Given that angle AOB measures 120 degrees and angle BOC measures 30 degrees, and assuming ray OB lies between ray OA and ray OC, what is the measure of angle AOC in degrees?",150,90,66.66666666666667
+prompt2,angle,single_number,"The diagram shows a quadrilateral with interior angles A, B, C, and D. Angle A measures 60 degrees, and Angle C measures 100 degrees. What is the sum of angles x and y?",200,340,50.0
+prompt2,angle,single_number,"The diagram shows three adjacent angles that lie on a straight line. The measures of these angles are given as (x + 15)°, (2x)°, and (x + 5)°. Calculate the value of x.",40,5,0.0
+prompt2,angle,single_number,"In the diagram, lines AB and CD are parallel. Line EF is a transversal that intersects AB at point G and CD at point H. The angle BGH is (3x + 10)° and the angle GHD is (2x + 40)°. Find the value of x.",26,-10,0.0
+prompt2,angle,single_number,"The diagram shows a straight line AOB. Ray OC originates from point O, creating angle AOC measuring 75°. Angle COB is labelled as 'x'. What is the value of x in degrees?",105,45,66.66666666666667
+prompt2,angle,single_number,"The diagram shows four rays (A, B, C, D) all originating from the same vertex. The angles provided for each ray are measured clockwise from a 0-degree reference line. Given that Ray A is at 60 degrees and Ray C is at 210 degrees, calculate the size of the interior angle AOC.",150,90,66.66666666666667
+prompt2,angle,single_number,"Points A, C, D, and B lie on a straight line in that order. Ray CE originates from point C. Given that ∠DCE = 140°, what is the measure of ∠ACE?",40,60,66.66666666666667
+prompt2,angle,single_number,The diagram shows a straight line with two angles. One angle is x degrees and the other is (2x + 30) degrees. Calculate the value of x.,50,90,66.66666666666667
+prompt2,angle,single_number,"In the diagram provided, rays AB, AC, and AD originate from a common vertex A. Given that the measure of angle BAC is 45 degrees and the measure of angle CAD is 45 degrees, what is the total measure of angle BAD?",90,135,0.0
+prompt2,angle,single_number,"Angles A, B, and C are adjacent angles that together form a straight line, labelled X. If Angle A measures 30 degrees and Angle B measures 75 degrees, what is the size of Angle C, in degrees?",75,45,66.66666666666667
+prompt2,angle,single_number,"The diagram shows angle ABC, which measures 135°. Calculate the size of the reflex angle ABC.",225,360,0.0
+prompt2,angle,single_number,"Angles AOB and BOC are adjacent angles on a straight line AOC. If angle AOB is 55 degrees, what is the value of x, representing angle BOC?",125,105,66.66666666666667
+prompt2,angle,single_number,"A quadrilateral has three interior angles measuring 60°, 105°, and 110°. Calculate the measure of the fourth interior angle.",85,75,66.66666666666667
+prompt2,angle,single_number,Calculate the sum of the measurements of all the acute angles listed.,90,360,66.66666666666667
+prompt2,angle,single_number,"In the diagram, AOC is a straight line. Ray OB originates from the vertex O. Given that ∠AOB = 55°, find the value of x, which represents ∠BOC.",125,105,66.66666666666667
+prompt2,angle,single_number,"The diagram displays angle ABC. Ray BA makes an angle of 40° from a horizontal reference line, and ray BC makes an angle of 115° from the same reference line, both originating from vertex B. Calculate the value of angle x.",75,65,66.66666666666667
+prompt2,angle,text,"Angle ∠ABC measures 110°. If ∠ABC and an adjacent angle together form a straight line, what is the measure of the adjacent angle, and what type of angle is it?",The adjacent angle measures 70° and it is an acute angle.,180°,33.333333333333336
+prompt2,angle,single_number,"The diagram shows three angles on a straight line. Angle A is x degrees, Angle B is 2x degrees, and Angle C is 30 degrees. Calculate the value of x.",50,180,66.66666666666667
+prompt2,angle,single_number,"In the diagram, O is the origin. All rays originate from O. What is the measure, in degrees, of angle COH?",150,90,66.66666666666667
+prompt2,angle,single_number,"In the diagram, Ray A, Ray B, and Ray C originate from the same point. You are given that Angle AC measures 90° and Angle AB measures 45°. What is the size of Angle BC?",45,135,66.66666666666667
+prompt2,angle,single_number,"In the given diagram, calculate the acute angle formed by the line segment connecting point (2,1) to point (10,6) and the line segment connecting point (10,6) to point (6,6). Give your answer to one decimal place.",32.0,45.1,0.0
+prompt2,angle,single_number,"In the given diagram, angle BCD is 120°. What is the reflex angle BCD?",240,360,50.0
+prompt2,angle,single_number,"Using the angle diagram represented by the given data, where all angle measures are taken from ray OA, what is the size of the reflex angle formed by rays OA and OD?",250,180,50.0
+prompt2,angle,single_number,"The diagram shows a series of rays originating from point O. The angles for each ray are measured anti-clockwise from ray OA. What is the size, in degrees, of angle DOF?",90,360,66.66666666666667
+prompt2,angle,single_number,"In the diagram, two lines intersect, forming four angles. Two of these angles, which are vertically opposite, are labelled as (2x + 10)° and (3x - 20)°. Calculate the size of one of these angles.",70,5°,0.0
+prompt2,angle,single_number,"Angles ∠ABC, ∠CBD, and ∠DBE are adjacent angles around point B. If ∠ABC = 50°, ∠CBD = 110°, and ∠DBE = 90°, what is the size of the remaining angle required to complete a full turn around point B?",110,40,66.66666666666667
+prompt2,angle,single_number,"In the diagram, AOD is a straight line. Calculate the value of x.",75,90,0.0
+prompt2,angle,single_number,"The diagram shows rays OA, OB, OC, and OD originating from point O. Given that angle AOB = 45°, angle AOC is a straight angle, and angle COD = 45°, calculate the size of angle BOD.",180,90,66.66666666666667
+prompt2,angle,single_number,"In the diagram shown, lines AB and CD intersect at point O. If angle AOC is 120 degrees, what is the value of angle BOD, which is labelled as 'x'?",120,60,66.66666666666667
+prompt2,angle,single_number,"Using the given coordinates, calculate the size of angle DAB. Give your answer in degrees, rounded to one decimal place.",123.7,[57.9],40.0
+prompt2,angle,single_number,"A straight line AB has a point O on it. Ray OC originates from O, creating two adjacent angles. Angle AOC is represented by (3x + 10) degrees, and Angle COB is represented by (2x - 5) degrees. What is the measure of angle AOC?",115,25,66.66666666666667
+prompt2,angle,text,Calculate the size of angle COD. What type of angle is angle COD?,"130 degrees, obtuse",[90 degrees],50.0
+prompt2,angle,single_number,"In a diagram where two straight lines intersect, Angle A is represented by the expression `(2x + 10)°` and Angle B is represented by `(3x - 20)°`. If Angle A and Angle B are adjacent angles on a straight line, calculate the value of x.",38,-2,0.0
+prompt2,angle,single_number,"Rays OA, OB and OC meet at point O. Angle AOB = 55 degrees and Angle BOC = 70 degrees. Given that Angle COA = x degrees, calculate the value of x.",235,105,50.0
+prompt2,angle,single_number,"The diagram shows three angles, (2x + 10)°, (x - 5)°, and (3x - 15)°, lying on a straight line ABC. Calculate the measure of angle DBC.",80,115,0.0
+prompt2,angle,mcq_single,Angle ABC has a measure of 90 degrees. Which of the following options best describes angle ABC?,Right angle,C,0.0
+prompt2,angle,single_number,"The diagram titled 'Angles on a Straight Line' shows three rays, A, B, and C, originating from the same point. Ray A and Ray C form a straight line. If the angle between Ray A and Ray B is 70 degrees, what is the value of 'x', the angle between Ray B and Ray C?",110,40,66.66666666666667
