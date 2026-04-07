@@ -591,12 +591,10 @@ def insights_and_recommendations(df):
 # ── MAIN ─────────────────────────────────────────────────────────────────────
 
 def main():
-    # DATA_DIR    = r"C:\Users\DELL\OneDrive\Desktop\EDA (v1)\v1\data"
-    # PROMPT1_DIR = r"C:\Users\DELL\OneDrive\Desktop\EDA (v1)\v1\prompt eval data\prompt1\questions"
-    # PROMPT2_DIR = r"C:\Users\DELL\OneDrive\Desktop\EDA (v1)\v1\prompt eval data\prompt2\questions"
-    Data1=r"C:\Users\DELL\OneDrive\Desktop\calismak\eda_full_project_ollama_v3\jsons"
-    # df = load_all_data(DATA_DIR, PROMPT1_DIR, PROMPT2_DIR)
-    df = load_all_data(Data1)
+    DATA_DIR    = r"C:\Users\DELL\OneDrive\Desktop\EDA (v1)\v1\data"
+    PROMPT1_DIR = r"C:\Users\DELL\OneDrive\Desktop\EDA (v1)\v1\prompt eval data\prompt1\questions"
+    PROMPT2_DIR = r"C:\Users\DELL\OneDrive\Desktop\EDA (v1)\v1\prompt eval data\prompt2\questions"
+    df = load_all_data(DATA_DIR, PROMPT1_DIR, PROMPT2_DIR)
     inspect_data(df)
     df = clean_data(df)
     df = engineer_features(df)
